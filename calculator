@@ -1,0 +1,30 @@
+num1 = float(input("Enter your first number: "))
+num2 = float(input("Enter your second number: "))
+
+def add():
+    print(num1 + num2)
+
+def subtract():
+    print(num1 - num2)
+
+def divide():
+    if (num1, num2) == 0:
+        print("invalid")
+    else:
+        print(num1 / num2)
+
+def multiply():
+    print(num1 * num2)
+
+operation = input("Enter your operation: + or - or / or *")
+
+if operation == "+":
+    add()
+elif operation == "-":
+    subtract()
+elif operation == "/":
+    divide()
+elif operation == "*":
+    multiply()
+else:
+    print("invalid operation")
